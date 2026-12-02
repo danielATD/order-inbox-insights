@@ -1,0 +1,8 @@
+.env
+*.db
+*.db-*
+out/
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/

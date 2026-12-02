@@ -1,0 +1,45 @@
+fecha,cliente,telefono,canal,producto,cantidad,total,estado
+2026-11-02,Luis Rodríguez,+507-68826140,Tienda,Pie de limón,2,"36,00",Pagado
+2026-11-27,Iván Rodríguez,66051965,WhatsApp,Galletas de avena (docena),1,7.50,pagado
+2026-11-04,Diego Rodríguez,+507-66885919,WhatsApp,Pie de limón,3,B/. 54.00,Pagado
+2026-11-15,Ana Batista,+507-64633753,llamada ,Torta de chocolate (entera),1,B/. 32.00,pagado
+09-11-26,María Pérez,+507-62544800,tienda,Pie de limón,4,72.00,Pagado
+16-11-26,Carlos Ríos,65283702,llamada ,Pie de limón,4,$72.00,Pagado
+2026-11-11,Camila Mendoza,65646924,Llamada,Galletas de avena (docena),2,15.00,pagado
+23-11-26,Ana Batista,50764633753,Llamada,Torta de chocolate (entera),1,$32.00,pendiente
+10/11/2026,Andrés Castillo,50769133945,WhatsApp,Galletas de avena (docena),2,$15.00,pendiente
+2026-11-30,Gabriela Pérez,6600-7909,Tienda,Caja de 6 empanadas,2,B/. 18.00,pagado 
+29/11/2026,Paola Batista,50761702533,Llamada,Croissant de mantequilla,3,"8,25",pagado
+22-11-26,Daniela Batista,50769966627,WA,Pan de masa madre,4,26.00,pendiente
+01-11-26,Gabriela Vargas,6708-9137,Tienda,Pan de masa madre,3,B/. 19.50,pagado
+12-11-26,María Pérez,+507 6254 4800,Llamada,Torta de chocolate (entera),3,B/. 96.00,pagado 
+2026-11-02,Héctor Ríos,6537-6146,WA,Torta de chocolate (entera),1,32.00,pendiente
+25/11/2026,Iván Rodríguez,(6605) 1965,llamada ,Torta de chocolate (entera),2,"64,00",Pagado
+30-11-26,María Pérez,+507-62544800,tienda,Pan de masa madre,1,6.50,pagado 
+06-11-26,Ana Batista,+507 6463 3753,WA,Pan de masa madre,2,$13.00,pagado 
+2026-11-10,Lucía Batista,68132064,whatsapp,Pie de limón,2,"36,00",Pagado
+18-11-26,Camila Mendoza,50765646924,whatsapp,Croissant de mantequilla,4,"11,00",Pagado
+11-11-26,Carlos Ríos,+507 6528 3702,WA,Pan de masa madre,2,13.00,Pagado
+13/11/2026,Paola González,+507 6733 4374,WA,Pie de limón,4,"72,00",pagado
+2026-11-05,Ana Batista,64633753,WA,Torta de chocolate (entera),3,96.00,Pagado
+14/11/2026,Lucía Batista,50768132064,Tienda,Caja de 6 empanadas,4,B/. 36.00,pendiente
+03-11-26,Isabel Sánchez,6992-9134,tienda,Caja de 6 empanadas,1,"9,00",pagado
+2026-11-17,Carlos Ríos,65283702,llamada ,Croissant de mantequilla,2,"5,50",pagado
+19/11/2026,Paola González,(6733) 4374,Tienda,Croissant de mantequilla,2,$5.50,pendiente
+2026-11-03,Ricardo Sánchez,50763363472,WA,Pan de masa madre,1,6.50,Pagado
+18-11-26,María Pérez,+507-65597580,tienda,Pan de masa madre,1,$6.50,Pagado
+18-11-26,Ana Batista,64633753,WhatsApp,Galletas de avena (docena),2,$15.00,Pagado
+2026-11-03,Ana Batista,+507 6463 3753,whatsapp,Pie de limón,4,"72,00",pendiente
+2026-11-23,Héctor Ríos,6537-6146,WhatsApp,Pie de limón,3,"54,00",pagado 
+07-11-26,María Pérez,6254-4800,Llamada,Galletas de avena (docena),1,7.50,Pagado
+20/11/2026,Gabriela Pérez,50766007909,Llamada,Torta de chocolate (entera),1,32.00,pagado
+2026-11-02,María Pérez,50765597580,WhatsApp,Croissant de mantequilla,4,11.00,pagado
+2026-11-29,Daniela Batista,69966627,whatsapp,Caja de 6 empanadas,4,B/. 36.00,pagado 
+02-11-26,Camila Herrera,50767232199,whatsapp,Croissant de mantequilla,4,$11.00,pagado
+03/11/2026,Paola González,50767334374,WA,Pan de masa madre,3,19.50,pagado 
+23-11-26,Luis Herrera,6762-8301,WA,Pan de masa madre,1,"6,50",pagado 
+2026-11-21,María Pérez,62544800,Llamada,Caja de 6 empanadas,1,"9,00",pagado
+16-11-26,Carlos Ríos,65283702,llamada ,Pie de limón,4,$72.00,Pagado
+22-11-26,Daniela Batista,50769966627,WA,Pan de masa madre,4,26.00,pendiente
+,Pedido sin datos,,WhatsApp,Pie de limón,1,18,pagado
+31/11/2026,Fecha imposible,6000-0000,Tienda,Croissant de mantequilla,2,5.50,pagado

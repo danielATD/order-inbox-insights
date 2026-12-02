@@ -1,0 +1,367 @@
+{
+ "records": [
+  {
+   "id": "rec0000xyz",
+   "createdTime": "2026-11-26T12:25:00.000Z",
+   "fields": {
+    "Name": "María Castillo",
+    "Contact": "(6192) 7955",
+    "Source": "Instagram",
+    "Message": "Mi pedido de ayer llegó tarde y el pan estaba aplastado.",
+    "Replied at": "2026-11-26T12:37:00+00:00"
+   }
+  },
+  {
+   "id": "rec0001xyz",
+   "createdTime": "2026-11-11T21:00:00.000Z",
+   "fields": {
+    "Name": "Daniela Batista",
+    "Contact": "danbati17@example.com",
+    "Source": "instagram DM",
+    "Message": "¿Hacen entregas en Costa del Este? ¿Cuánto cobran?",
+    "Replied at": "2026-11-12T22:00:00+00:00"
+   }
+  },
+  {
+   "id": "rec0002xyz",
+   "createdTime": "2026-11-10T12:55:00.000Z",
+   "fields": {
+    "Name": "Daniela Batista",
+    "Contact": "+507-69966627",
+    "Source": "Web form",
+    "Message": "¿Hacen entregas en Costa del Este? ¿Cuánto cobran?"
+   }
+  },
+  {
+   "id": "rec0003xyz",
+   "createdTime": "2026-11-04T19:40:00.000Z",
+   "fields": {
+    "Name": "Camila Mendoza",
+    "Contact": "cammend14@example.com",
+    "Source": "Instagram",
+    "Message": "¿Hacen tortas personalizadas para cumpleaños? Es para el 14 de diciembre, unas 20 personas."
+   }
+  },
+  {
+   "id": "rec0004xyz",
+   "createdTime": "2026-11-14T19:10:00.000Z",
+   "fields": {
+    "Name": "Diego Rodríguez",
+    "Contact": "6688-5919",
+    "Source": "Web form",
+    "Message": "¿Tienen opciones sin gluten?"
+   }
+  },
+  {
+   "id": "rec0005xyz",
+   "createdTime": "2026-11-27T23:10:00.000Z",
+   "fields": {
+    "Name": "Carlos Ríos",
+    "Contact": "carros19@example.com",
+    "Source": "Instagram",
+    "Message": "¿Tienen opciones sin gluten?",
+    "Replied at": "2026-11-28T00:40:00+00:00"
+   }
+  },
+  {
+   "id": "rec0006xyz",
+   "createdTime": "2026-11-27T00:55:00.000Z",
+   "fields": {
+    "Name": "Paola Batista",
+    "Contact": "50761702533",
+    "Source": "Web form",
+    "Message": "Mi pedido de ayer llegó tarde y el pan estaba aplastado.",
+    "Replied at": "2026-11-27T01:40:00+00:00"
+   }
+  },
+  {
+   "id": "rec0007xyz",
+   "createdTime": "2026-11-03T22:00:00.000Z",
+   "fields": {
+    "Name": "Andrés Sánchez",
+    "Contact": "andsnc26@example.com",
+    "Source": "Instagram",
+    "Message": "¿Cuánto cuesta la torta de chocolate entera?",
+    "Replied at": "2026-11-04T08:00:00+00:00"
+   }
+  },
+  {
+   "id": "rec0008xyz",
+   "createdTime": "2026-11-29T13:00:00.000Z",
+   "fields": {
+    "Name": "Ana Batista",
+    "Contact": "6463-3753",
+    "Source": "Web form",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?",
+    "Replied at": "2026-11-29T13:12:00+00:00"
+   }
+  },
+  {
+   "id": "rec0009xyz",
+   "createdTime": "2026-11-23T19:10:00.000Z",
+   "fields": {
+    "Name": "María Pérez",
+    "Contact": "marpre31@example.com",
+    "Source": "Instagram",
+    "Message": "¿Llegan a San Miguelito o solo dentro de la ciudad?",
+    "Replied at": "2026-11-23T23:10:00+00:00"
+   }
+  },
+  {
+   "id": "rec0010xyz",
+   "createdTime": "2026-11-24T20:00:00.000Z",
+   "fields": {
+    "Name": "Andrés Castillo",
+    "Contact": "+507 6913 3945",
+    "Source": "Instagram",
+    "Message": "¿A qué hora abren los domingos?"
+   }
+  },
+  {
+   "id": "rec0011xyz",
+   "createdTime": "2026-11-12T16:25:00.000Z",
+   "fields": {
+    "Name": "Daniela Batista",
+    "Contact": "danbati17@example.com",
+    "Source": "Web form",
+    "Message": "¿Qué precio tiene la docena de galletas de avena?",
+    "Replied at": "2026-11-12T17:10:00+00:00"
+   }
+  },
+  {
+   "id": "rec0012xyz",
+   "createdTime": "2026-11-05T16:55:00.000Z",
+   "fields": {
+    "Name": "Andrés Castillo",
+    "Contact": "50769133945",
+    "Source": "Instagram",
+    "Message": "¿Cuánto cuesta la torta de chocolate entera?",
+    "Replied at": "2026-11-05T17:07:00+00:00"
+   }
+  },
+  {
+   "id": "rec0013xyz",
+   "createdTime": "2026-11-17T15:00:00.000Z",
+   "fields": {
+    "Name": "Raúl Herrera",
+    "Contact": "raherr32@example.com",
+    "Source": "Web form",
+    "Message": "¿Cuánto cuesta la torta de chocolate entera?",
+    "Replied at": "2026-11-17T15:12:00+00:00"
+   }
+  },
+  {
+   "id": "rec0014xyz",
+   "createdTime": "2026-11-29T15:40:00.000Z",
+   "fields": {
+    "Name": "Isabel Sánchez",
+    "Contact": "69929134",
+    "Source": "Instagram",
+    "Message": "¿Hacen tortas personalizadas para cumpleaños? Es para el 14 de diciembre, unas 20 personas."
+   }
+  },
+  {
+   "id": "rec0015xyz",
+   "createdTime": "2026-11-02T15:55:00.000Z",
+   "fields": {
+    "Name": "Luis Castillo",
+    "Contact": "luicast7@example.com",
+    "Source": "instagram DM",
+    "Message": "¿Cuánto cuesta la torta de chocolate entera?"
+   }
+  },
+  {
+   "id": "rec0016xyz",
+   "createdTime": "2026-11-12T20:10:00.000Z",
+   "fields": {
+    "Name": "María Castillo",
+    "Contact": "+507-61927955",
+    "Source": "Web form",
+    "Message": "¿Cuánto cuesta la torta de chocolate entera?",
+    "Replied at": "2026-11-12T21:40:00+00:00"
+   }
+  },
+  {
+   "id": "rec0017xyz",
+   "createdTime": "2026-11-07T12:25:00.000Z",
+   "fields": {
+    "Name": "Gabriela Vargas",
+    "Contact": "gabvarg22@example.com",
+    "Source": "Web form",
+    "Message": "Quisiera cotizar 3 tortas para una boda pequeña en enero.",
+    "Replied at": "2026-11-07T12:37:00+00:00"
+   }
+  },
+  {
+   "id": "rec0018xyz",
+   "createdTime": "2026-11-20T23:10:00.000Z",
+   "fields": {
+    "Name": "Paola González",
+    "Contact": "+507 6619 4517",
+    "Source": "Instagram",
+    "Message": "¿Qué precio tiene la docena de galletas de avena?"
+   }
+  },
+  {
+   "id": "rec0019xyz",
+   "createdTime": "2026-11-06T21:25:00.000Z",
+   "fields": {
+    "Name": "Paola Batista",
+    "Contact": "paobati23@example.com",
+    "Source": "Instagram",
+    "Message": "¿Dónde queda el local? No lo encuentro en el mapa.",
+    "Replied at": "2026-11-06T21:37:00+00:00"
+   }
+  },
+  {
+   "id": "rec0020xyz",
+   "createdTime": "2026-11-03T18:00:00.000Z",
+   "fields": {
+    "Name": "Isabel Sánchez",
+    "Contact": "+507-69929134",
+    "Source": "instagram DM",
+    "Message": "Me cobraron dos veces el pedido de la tienda en línea."
+   }
+  },
+  {
+   "id": "rec0021xyz",
+   "createdTime": "2026-11-03T22:10:00.000Z",
+   "fields": {
+    "Name": "Ricardo Sánchez",
+    "Contact": "ricsnc34@example.com",
+    "Source": "Instagram",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?",
+    "Replied at": "2026-11-03T23:40:00+00:00"
+   }
+  },
+  {
+   "id": "rec0022xyz",
+   "createdTime": "2026-11-14T12:25:00.000Z",
+   "fields": {
+    "Name": "Carlos Ríos",
+    "Contact": "+507 6528 3702",
+    "Source": "Instagram",
+    "Message": "¿Qué precio tiene la docena de galletas de avena?"
+   }
+  },
+  {
+   "id": "rec0023xyz",
+   "createdTime": "2026-11-29T00:25:00.000Z",
+   "fields": {
+    "Name": "María Ríos",
+    "Contact": "marros1@example.com",
+    "Source": "instagram DM",
+    "Message": "¿Llegan a San Miguelito o solo dentro de la ciudad?",
+    "Replied at": "2026-11-29T04:25:00+00:00"
+   }
+  },
+  {
+   "id": "rec0024xyz",
+   "createdTime": "2026-11-01T18:10:00.000Z",
+   "fields": {
+    "Name": "Héctor Ríos",
+    "Contact": "65376146",
+    "Source": "Instagram",
+    "Message": "¿Llegan a San Miguelito o solo dentro de la ciudad?",
+    "Replied at": "2026-11-03T18:30:00+00:00"
+   }
+  },
+  {
+   "id": "rec0025xyz",
+   "createdTime": "2026-11-16T00:10:00.000Z",
+   "fields": {
+    "Name": "Paola Batista",
+    "Contact": "paobati23@example.com",
+    "Source": "instagram DM",
+    "Message": "¿A qué hora abren los domingos?",
+    "Replied at": "2026-11-16T00:22:00+00:00"
+   }
+  },
+  {
+   "id": "rec0026xyz",
+   "createdTime": "2026-11-03T21:55:00.000Z",
+   "fields": {
+    "Name": "Luis Herrera",
+    "Contact": "+507-67628301",
+    "Source": "instagram DM",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?"
+   }
+  },
+  {
+   "id": "rec0027xyz",
+   "createdTime": "2026-11-12T16:10:00.000Z",
+   "fields": {
+    "Name": "Carlos Mendoza",
+    "Contact": "carmend9@example.com",
+    "Source": "Web form",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?",
+    "Replied at": "2026-11-12T16:22:00+00:00"
+   }
+  },
+  {
+   "id": "rec0028xyz",
+   "createdTime": "2026-11-26T00:10:00.000Z",
+   "fields": {
+    "Name": "María Pérez",
+    "Contact": "65597580",
+    "Source": "Instagram",
+    "Message": "¿Llegan a San Miguelito o solo dentro de la ciudad?",
+    "Replied at": "2026-11-28T00:30:00+00:00"
+   }
+  },
+  {
+   "id": "rec0029xyz",
+   "createdTime": "2026-11-20T22:40:00.000Z",
+   "fields": {
+    "Name": "Luis Rodríguez",
+    "Contact": "luirodr3@example.com",
+    "Source": "instagram DM",
+    "Message": "¿Hacen entregas en Costa del Este? ¿Cuánto cobran?",
+    "Replied at": "2026-11-21T23:40:00+00:00"
+   }
+  },
+  {
+   "id": "rec0030xyz",
+   "createdTime": "2026-11-22T00:10:00.000Z",
+   "fields": {
+    "Name": "Carlos Mendoza",
+    "Contact": "6684-4078",
+    "Source": "Instagram",
+    "Message": "Me encantó el croissant, ¡gracias!",
+    "Replied at": "2026-11-22T10:10:00+00:00"
+   }
+  },
+  {
+   "id": "rec0031xyz",
+   "createdTime": "2026-11-02T18:55:00.000Z",
+   "fields": {
+    "Name": "Héctor Ríos",
+    "Contact": "hcros13@example.com",
+    "Source": "Web form",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?",
+    "Replied at": "2026-11-02T20:25:00+00:00"
+   }
+  },
+  {
+   "id": "rec0032xyz",
+   "createdTime": "2026-11-24T15:00:00.000Z",
+   "fields": {
+    "Name": "Andrés Castillo",
+    "Contact": "+507-69133945",
+    "Source": "Web form",
+    "Message": "Necesito 50 empanadas para un evento de oficina el viernes, ¿me pueden dar precio?"
+   }
+  },
+  {
+   "id": "rec0033xyz",
+   "createdTime": "2026-11-04T18:55:00.000Z",
+   "fields": {
+    "Name": "Gabriela Pérez",
+    "Contact": "gabpre20@example.com",
+    "Source": "instagram DM",
+    "Message": "¿Dónde queda el local? No lo encuentro en el mapa.",
+    "Replied at": "2026-11-06T19:15:00+00:00"
+   }
+  }
+ ]
+}

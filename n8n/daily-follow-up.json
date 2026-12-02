@@ -1,0 +1,68 @@
+{
+  "name": "Order inbox insights: daily follow-up list",
+  "nodes": [
+    {
+      "parameters": {"rule": {"interval": [{"field": "cronExpression", "expression": "0 7 * * 1-6"}]}},
+      "id": "a1f0c1e2-0001-4c1a-9b10-000000000001",
+      "name": "Every morning at 7, Monday to Saturday",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {"command": "cd /opt/order-inbox-insights && python3 -m insights --live --claude > /dev/null && cat out/answers.json"},
+      "id": "a1f0c1e2-0002-4c1a-9b10-000000000002",
+      "name": "Run the pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = JSON.parse($input.first().json.stdout);\nconst leads = data.answers.find(a => a.id === 'leads_to_follow_up');\nconst cols = leads.columns;\nconst rows = leads.rows.map(r => Object.fromEntries(cols.map((c, i) => [c, r[i]])));\nconst lines = rows.map(r => `${r.name} (${r.channel}, ${r.created_at.slice(0, 10)}): ${r.message}`);\nreturn [{ json: { count: rows.length, text: lines.join('\\n'), dropped: data.quality.dropped.length } }];"
+      },
+      "id": "a1f0c1e2-0003-4c1a-9b10-000000000003",
+      "name": "Pick the leads nobody answered",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {"caseSensitive": true, "typeValidation": "strict"},
+          "conditions": [{"leftValue": "={{ $json.count }}", "rightValue": 0, "operator": {"type": "number", "operation": "gt"}}],
+          "combinator": "and"
+        }
+      },
+      "id": "a1f0c1e2-0004-4c1a-9b10-000000000004",
+      "name": "Any leads waiting?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [720, 0]
+    },
+    {
+      "parameters": {
+        "fromEmail": "insights@example.com",
+        "toEmail": "owner@example.com",
+        "subject": "={{ $json.count }} customers asked to buy and are still waiting for a reply",
+        "emailFormat": "text",
+        "text": "={{ $json.text }}\n\nRows left out of today's numbers: {{ $json.dropped }}. Open the dashboard for the reasons.",
+        "options": {}
+      },
+      "id": "a1f0c1e2-0005-4c1a-9b10-000000000005",
+      "name": "Email the owner",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [960, -80]
+    }
+  ],
+  "connections": {
+    "Every morning at 7, Monday to Saturday": {"main": [[{"node": "Run the pipeline", "type": "main", "index": 0}]]},
+    "Run the pipeline": {"main": [[{"node": "Pick the leads nobody answered", "type": "main", "index": 0}]]},
+    "Pick the leads nobody answered": {"main": [[{"node": "Any leads waiting?", "type": "main", "index": 0}]]},
+    "Any leads waiting?": {"main": [[{"node": "Email the owner", "type": "main", "index": 0}], []]}
+  },
+  "settings": {"executionOrder": "v1"},
+  "pinData": {}
+}

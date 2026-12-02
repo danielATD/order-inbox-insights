@@ -1,0 +1,13 @@
+[project]
+name = "order-inbox-insights"
+version = "0.1.0"
+description = "Orders and customer questions from Shopify, a Google Sheet and Airtable, normalized, labeled with Claude and turned into answers."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
